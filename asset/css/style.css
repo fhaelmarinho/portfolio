@@ -520,6 +520,26 @@ ol {
   transform: translateY(-2px);
 }
 
+.pillar-media {
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: var(--space-1);
+}
+
+.pillar-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 480ms var(--ease-out);
+}
+
+.pillar-card:hover .pillar-media img {
+  transform: scale(1.03);
+}
+
 .pillar-index {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
