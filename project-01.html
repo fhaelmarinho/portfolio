@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Estudo de caso: Caixa Econômica Federal — Arquitetura de Informação, Sitegrama, Prototipação do Internet Banking (IBC) e UX por Rafael Marinho." />
+  <title>Case Caixa Econômica Federal — Rafael Marinho</title>
+  <link rel="icon" type="image/svg+xml" href="asset/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inder&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="asset/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a class="brand" href="index.html" aria-label="Rafael Marinho — Página inicial">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-name">Rafael Marinho</span>
+      </a>
+
+      <nav class="nav-group" aria-label="Navegação principal">
+        <ul class="nav-links">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li>
+            <a class="nav-link nav-link--resume" href="asset/cv-rafael-marinho.pdf" download="CV-Rafael-Marinho.pdf">
+              <span>Resume</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+
+        <div class="nav-icons" aria-label="Links diretos e perfis">
+          <a class="icon-link" href="mailto:fhaelmarinho@gmail.com" title="Email: fhaelmarinho@gmail.com" aria-label="Enviar email para fhaelmarinho@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </a>
+
+          <a class="icon-link" href="https://www.linkedin.com/in/fhaelmarinho" target="_blank" rel="noopener noreferrer" title="LinkedIn — Rafael Marinho" aria-label="Perfil no LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+
+          <a class="icon-link" href="https://www.github.com/fhaelmarinho" target="_blank" rel="noopener noreferrer" title="GitHub — Rafael Marinho" aria-label="Perfil no GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+              <path d="M9 18c-4.51 2-5-2-7-2" />
+            </svg>
+          </a>
+
+          <a class="icon-link icon-link--placeholder" href="https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907" data-lattes="inserir-depois" title="Currículo Lattes" aria-label="Currículo Lattes">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="case-hero">
+      <div class="container">
+        <a class="case-back" href="index.html#projetos">
+          <span aria-hidden="true">&larr;</span>
+          <span>Voltar para projetos</span>
+        </a>
+
+        <div class="case-header">
+          <div class="project-tags">
+            <span class="tag tag--accent">Arquitetura de Informação</span>
+            <span class="tag">Prototipação</span>
+            <span class="tag">UX Design</span>
+          </div>
+
+          <h1 class="hero-title">
+            Caixa Econômica Federal <span>— Portal Institucional &amp; Internet Banking (IBC)</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Mapeamento completo do Portal Caixa, definição estrutural por meio de sitegrama,
+            taxonomia, matrizes de rastreabilidade e prototipação navegável validada com a
+            Alta Gestão para a área crítica do Internet Banking Caixa (IBC).
+          </p>
+        </div>
+
+        <dl class="case-meta-grid">
+          <div class="case-meta-item">
+            <dt class="case-meta-label">Cliente</dt>
+            <dd class="case-meta-value">Caixa Econômica Federal</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt class="case-meta-label">Atuação</dt>
+            <dd class="case-meta-value">Arquitetura de Informação &amp; UX</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt class="case-meta-label">Escopo</dt>
+            <dd class="case-meta-value">Portal Caixa &amp; IBC</dd>
+          </div>
+          <div class="case-meta-item">
+            <dt class="case-meta-label">Foco</dt>
+            <dd class="case-meta-value">Facilidade de uso e encontrabilidade</dd>
+          </div>
+        </dl>
+
+        <figure class="case-cover">
+          <div class="case-cover-frame">
+            <img src="asset/img/project-01.jpg" alt="Visão geral do estudo de caso Portal Institucional e Internet Banking Caixa" />
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section section--bordered" aria-labelledby="mapeamento-titulo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">01 / Diagnóstico &amp; Estrutura</span>
+            <h2 class="section-title" id="mapeamento-titulo">Mapeamento do Portal Caixa e Sitegrama</h2>
+          </div>
+          <p class="section-meta">Visão sistêmica dos produtos</p>
+        </div>
+
+        <p class="case-intro-text">
+          Para organizar um ecossistema digital de grande escala e alta capilaridade de
+          serviços públicos e bancários, o trabalho iniciou com o mapeamento integral das
+          páginas existentes, permitindo enxergar dependências, caminhos redundantes e
+          oportunidades de simplificação.
+        </p>
+
+        <div class="flexgrid-2">
+          <article class="pillar-card">
+            <span class="pillar-index">MAPEAMENTO /</span>
+            <h3 class="pillar-title">Levantamento completo do Portal Caixa</h3>
+            <p class="pillar-desc">
+              Inventário detalhado de conteúdos, produtos e serviços distribuídos pelo portal,
+              identificando gargalos de navegação e pontos críticos para acesso rápido às
+              principais funcionalidades demandadas pelos clientes e cidadãos.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">SITEGRAMA /</span>
+            <h3 class="pillar-title">Hierarquia e ligação entre produtos Caixa</h3>
+            <p class="pillar-desc">
+              Criação do sitegrama estrutural apresentando com clareza a hierarquia das
+              seções e os vínculos de navegação entre as páginas dos diferentes produtos
+              Caixa, consolidando uma base única para equipe de produto e tecnologia.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--bordered" aria-labelledby="prototipacao-titulo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">02 / Interface &amp; Validação Executiva</span>
+            <h2 class="section-title" id="prototipacao-titulo">Wireframes e protótipos para o Internet Banking Caixa (IBC)</h2>
+          </div>
+          <p class="section-meta">Área crítica transacional</p>
+        </div>
+
+        <p class="case-intro-text">
+          Na frente voltada ao Internet Banking Caixa (IBC), o foco recaiu sobre fluxos
+          sensíveis e operações essenciais de autoatendimento, garantindo previsibilidade,
+          clareza na tomada de decisão e alinhamento direto com as diretrizes estratégicas
+          da instituição.
+        </p>
+
+        <div class="flexgrid-3">
+          <article class="pillar-card">
+            <span class="pillar-index">01 /</span>
+            <h3 class="pillar-title">Wireframes Estruturais</h3>
+            <p class="pillar-desc">
+              Desenho das telas e organização modular das informações para reduzir ruído
+              visual, destacar ações prioritárias e dar consistência às interfaces do portal
+              e do IBC.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">02 /</span>
+            <h3 class="pillar-title">Protótipos Navegáveis</h3>
+            <p class="pillar-desc">
+              Construção de protótipos interativos simulando fluxos reais da área crítica do
+              Internet Banking Caixa, permitindo testar transições e caminhos antes da etapa
+              de implementação.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">03 /</span>
+            <h3 class="pillar-title">Validação com a Alta Gestão</h3>
+            <p class="pillar-desc">
+              Apresentação e validação dos protótipos diretamente com a Alta Gestão da Caixa,
+              acelerando decisões de negócio e mitigando riscos em entregas de alto impacto.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--bordered" aria-labelledby="governanca-titulo">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">03 / Governança &amp; Experiência</span>
+            <h2 class="section-title" id="governanca-titulo">Rastreabilidade, taxonomia e jornada do usuário</h2>
+          </div>
+          <p class="section-meta">Facilidade de uso e encontrabilidade</p>
+        </div>
+
+        <div class="flexgrid-3">
+          <article class="pillar-card">
+            <span class="pillar-index">RASTREABILIDADE /</span>
+            <h3 class="pillar-title">Matrizes de Rastreabilidade</h3>
+            <ul class="skill-list">
+              <li>Vinculação entre requisitos de negócio e telas</li>
+              <li>Mapeamento de impactos entre produtos e fluxos</li>
+              <li>Documentação auditável para times multidisciplinares</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">TAXONOMIA /</span>
+            <h3 class="pillar-title">Organização e Rotulagem</h3>
+            <ul class="skill-list">
+              <li>Classificação lógica dos produtos e serviços Caixa</li>
+              <li>Padronização de nomenclaturas orientada ao usuário</li>
+              <li>Redução de ambiguidade nos menus e buscas</li>
+            </ul>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-index">JORNADA /</span>
+            <h3 class="pillar-title">Usabilidade e Encontrabilidade</h3>
+            <ul class="skill-list">
+              <li>Mapeamento ponta a ponta da jornada do usuário</li>
+              <li>Priorização de facilidade de uso em tarefas críticas</li>
+              <li>Caminhos diretos para aumentar a encontrabilidade</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--bordered" aria-labelledby="proximo-passo-titulo">
+      <div class="container">
+        <div class="contact-banner">
+          <div class="contact-banner-copy">
+            <span class="section-kicker">Próximos passos</span>
+            <h2 class="section-title" id="proximo-passo-titulo">Quer saber mais sobre este projeto?</h2>
+            <p class="pillar-desc">
+              Explore outros trabalhos no portfólio ou entre em contato para conversarmos sobre
+              arquitetura de informação, UX e engenharia de produtos digitais.
+            </p>
+          </div>
+          <div class="flex-wrap">
+            <a class="btn btn-primary" href="index.html#projetos">Ver todos os projetos</a>
+            <a class="btn btn-secondary" href="mailto:fhaelmarinho@gmail.com">Enviar email</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2026 Rafael Marinho. Desenvolvedor, Arquiteto de Informação e UX.</p>
+      <div class="footer-links">
+        <a class="footer-text-link" href="index.html">Home</a>
+        <a class="footer-text-link" href="about.html">About</a>
+        <a class="footer-text-link" href="asset/cv-rafael-marinho.pdf" download="CV-Rafael-Marinho.pdf">Resume (PDF)</a>
+        <a class="footer-text-link" href="mailto:fhaelmarinho@gmail.com">Email</a>
+        <a class="footer-text-link" href="https://www.linkedin.com/in/fhaelmarinho" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="footer-text-link" href="https://www.github.com/fhaelmarinho" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="footer-text-link" href="https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907" title="Currículo Lattes">Currículo Lattes</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
