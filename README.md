@@ -56,12 +56,3 @@ O portfólio reúne:
 └── README.md
 ```
 
-## Execução local
-
-Como o projeto utiliza arquivos estáticos, ele pode ser executado diretamente no navegador ou por um servidor local simples.
-
-```bash
-python3 -m http.server 8000
-```
-
-Acesse `http://localhost:8000` no navegador.
