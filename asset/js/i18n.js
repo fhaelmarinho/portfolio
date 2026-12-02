@@ -410,22 +410,32 @@
   const normalizeLang = (value) => {
     if (!value) return "pt";
     const lower = String(value).toLowerCase();
-    return lower === "us" || lower === "en" || lower === "en-us" ? "us" : "pt";
+    return lower === "us" || lower === "en" || lower.startsWith("en-") || lower.startsWith("en_")
+      ? "us"
+      : "pt";
   };
 
-  const getInitialLang = () => {
+  const getBrowserLang = () => {
+    const preferred =
+      (Array.isArray(navigator.languages) && navigator.languages[0]) ||
+      navigator.language ||
+      "";
+    return normalizeLang(preferred);
+  };
+
+  const getInitialState = () => {
     const params = new URLSearchParams(window.location.search);
     const paramLang = params.get("lang");
     if (paramLang) {
-      return normalizeLang(paramLang);
+      return { lang: normalizeLang(paramLang), persist: true };
     }
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
-      if (saved) return normalizeLang(saved);
+      if (saved) return { lang: normalizeLang(saved), persist: false };
     } catch (_) {
       // Ignore storage access errors
     }
-    return "pt";
+    return { lang: getBrowserLang(), persist: false };
   };
 
   const ATTR_MAPPINGS = [
@@ -455,7 +465,7 @@
     });
   };
 
-  const applyLanguage = (rawLang) => {
+  const applyLanguage = (rawLang, { persist = true } = {}) => {
     captureOriginals();
     const lang = normalizeLang(rawLang);
     const isUs = lang === "us";
@@ -501,10 +511,12 @@
       }
     });
 
-    try {
-      localStorage.setItem(STORAGE_KEY, lang);
-    } catch (_) {
-      // Ignore storage access errors
+    if (persist) {
+      try {
+        localStorage.setItem(STORAGE_KEY, lang);
+      } catch (_) {
+        // Ignore storage access errors
+      }
     }
   };
 
@@ -515,7 +527,7 @@
       link.addEventListener("click", (event) => {
         event.preventDefault();
         const targetLang = normalizeLang(link.getAttribute("data-lang"));
-        applyLanguage(targetLang);
+        applyLanguage(targetLang, { persist: true });
 
         const url = new URL(window.location.href);
         if (url.searchParams.has("lang")) {
@@ -525,7 +537,8 @@
       });
     });
 
-    applyLanguage(getInitialLang());
+    const initial = getInitialState();
+    applyLanguage(initial.lang, { persist: initial.persist });
   };
 
   if (document.readyState === "loading") {
