@@ -3,13 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Estudo de caso: Análise de Dados de Gastos com Viagens de Servidores Públicos (Portal da Transparência - Governo Federal) com Python, Pandas, Matplotlib, Seaborn e Jupyter Notebook por Rafael Marinho." />
-  <title>Análise de Gastos Públicos com Viagens — Rafael Marinho</title>
+  <meta name="description" content="Estudo de caso: Análise de Dados de Gastos com Viagens de Servidores Públicos (Portal da Transparência - Governo Federal) com Python, Pandas, Matplotlib, Seaborn e Jupyter Notebook por Rafael Marinho." data-i18n-content="p4.metaDesc" />
+  <title data-i18n="p4.title">Análise de Gastos Públicos com Viagens — Rafael Marinho</title>
   <link rel="icon" type="image/svg+xml" href="asset/img/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inder&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="asset/css/style.css" />
+  <script src="asset/js/i18n.js" defer></script>
 </head>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KCTS4HB9"></script>
 <script>
@@ -20,18 +21,18 @@
 <body>
   <header class="site-header">
     <div class="container nav-wrapper">
-      <a class="brand" href="index.html" aria-label="Rafael Marinho — Página inicial">
+      <a class="brand" href="index.html" aria-label="Rafael Marinho — Página inicial" data-i18n-aria-label="common.brandAria">
         <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
         <span class="brand-name">Rafael Marinho</span>
       </a>
 
-      <nav class="nav-group" aria-label="Navegação principal">
+      <nav class="nav-group" aria-label="Navegação principal" data-i18n-aria-label="common.navAria">
         <ul class="nav-links">
-          <li><a class="nav-link" href="index.html">Home</a></li>
-          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="index.html" data-i18n="common.navHome">Home</a></li>
+          <li><a class="nav-link" href="about.html" data-i18n="common.navAbout">About</a></li>
           <li>
-            <a class="nav-link nav-link--resume" href="asset/cv-rafael-marinho.pdf" download="CV-Rafael-Marinho.pdf">
-              <span>Resume</span>
+            <a class="nav-link nav-link--resume" href="asset/cv-rafael-marinho.pdf" download="CV-Rafael-Marinho.pdf" data-i18n-href="common.resumeHref" data-i18n-download="common.resumeDownload">
+              <span data-i18n="common.navResume">Resume</span>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
                 <polyline points="7 10 12 15 17 10" />
@@ -41,15 +42,15 @@
           </li>
         </ul>
 
-        <div class="nav-icons" aria-label="Links diretos e perfis">
-          <a class="icon-link" href="mailto:fhaelmarinho@gmail.com" title="Email: fhaelmarinho@gmail.com" aria-label="Enviar email para fhaelmarinho@gmail.com">
+        <div class="nav-icons" aria-label="Links diretos e perfis" data-i18n-aria-label="common.iconsAria">
+          <a class="icon-link" href="mailto:fhaelmarinho@gmail.com" title="Email: fhaelmarinho@gmail.com" aria-label="Enviar email para fhaelmarinho@gmail.com" data-i18n-title="common.emailTitle" data-i18n-aria-label="common.emailAria">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="2" y="4" width="20" height="16" rx="2" />
               <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
             </svg>
           </a>
 
-          <a class="icon-link" href="https://www.linkedin.com/in/fhaelmarinho" target="_blank" rel="noopener noreferrer" title="LinkedIn — Rafael Marinho" aria-label="Perfil no LinkedIn">
+          <a class="icon-link" href="https://www.linkedin.com/in/fhaelmarinho" target="_blank" rel="noopener noreferrer" title="LinkedIn — Rafael Marinho" aria-label="Perfil no LinkedIn" data-i18n-title="common.linkedinTitle" data-i18n-aria-label="common.linkedinAria">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
               <rect x="2" y="9" width="4" height="12" />
@@ -57,19 +58,25 @@
             </svg>
           </a>
 
-          <a class="icon-link" href="https://www.github.com/fhaelmarinho" target="_blank" rel="noopener noreferrer" title="GitHub — Rafael Marinho" aria-label="Perfil no GitHub">
+          <a class="icon-link" href="https://www.github.com/fhaelmarinho" target="_blank" rel="noopener noreferrer" title="GitHub — Rafael Marinho" aria-label="Perfil no GitHub" data-i18n-title="common.githubTitle" data-i18n-aria-label="common.githubAria">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
               <path d="M9 18c-4.51 2-5-2-7-2" />
             </svg>
           </a>
 
-          <a class="icon-link icon-link--placeholder" href="https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907" data-lattes="inserir-depois" title="Currículo Lattes" aria-label="Currículo Lattes">
+          <a class="icon-link icon-link--placeholder" href="https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907" data-lattes="inserir-depois" title="Currículo Lattes" aria-label="Currículo Lattes" data-i18n-title="common.lattesTitle" data-i18n-aria-label="common.lattesAria">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
               <path d="M6 12v5c3 3 9 3 12 0v-5" />
             </svg>
           </a>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Seletor de idioma" data-i18n-aria-label="common.langAria">
+          <a class="lang-link is-active" href="?lang=pt" data-lang="pt" aria-current="true">PT</a>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <a class="lang-link" href="?lang=us" data-lang="us">US</a>
         </div>
       </nav>
     </div>
@@ -80,21 +87,21 @@
       <div class="container">
         <a class="case-back" href="index.html#projetos">
           <span aria-hidden="true">&larr;</span>
-          <span>Voltar para projetos</span>
+          <span data-i18n="common.caseBack">Voltar para projetos</span>
         </a>
 
         <div class="case-header">
           <div class="project-tags">
-            <span class="tag tag--accent">Análise de Dados</span>
-            <span class="tag">ETL</span>
-            <span class="tag">Dados Abertos</span>
+            <span class="tag tag--accent" data-i18n="p4.tag1">Análise de Dados</span>
+            <span class="tag" data-i18n="p4.tag2">ETL</span>
+            <span class="tag" data-i18n="p4.tag3">Dados Abertos</span>
           </div>
 
-          <h1 class="hero-title">
+          <h1 class="hero-title" data-i18n="p4.heroTitle">
             Gastos com Viagens de Servidores Públicos <span>— Portal da Transparência</span>
           </h1>
 
-          <p class="hero-subtitle">
+          <p class="hero-subtitle" data-i18n="p4.heroSub">
             Análise exploratória de dados (EDA) dos gastos com viagens de servidores públicos
             federais disponibilizados pelo Portal da Transparência do Governo Federal,
             extraindo insights sobre padrões de viagens, órgãos com maiores gastos, destinos
@@ -102,35 +109,35 @@
           </p>
 
           <div class="hero-actions">
-            <a class="btn btn-primary" href="https://github.com/fhaelmarinho/analise_de_dados-portal_da_transparencia/blob/main/Governo%20Federal%20-%20Analise%20Dados%20de%20Viagem.ipynb" target="_blank" rel="noopener noreferrer">
+            <a class="btn btn-primary" href="https://github.com/fhaelmarinho/analise_de_dados-portal_da_transparencia/blob/main/Governo%20Federal%20-%20Analise%20Dados%20de%20Viagem.ipynb" target="_blank" rel="noopener noreferrer" data-i18n="p4.ctaNotebook">
               Ver Notebook no GitHub
             </a>
-            <a class="btn btn-secondary" href="#fontes-dados">Explorar metodologia</a>
+            <a class="btn btn-secondary" href="#fontes-dados" data-i18n="p4.ctaMethod">Explorar metodologia</a>
           </div>
         </div>
 
         <dl class="case-meta-grid">
           <div class="case-meta-item">
-            <dt class="case-meta-label">Fonte</dt>
-            <dd class="case-meta-value">Portal da Transparência (Gov.br)</dd>
+            <dt class="case-meta-label" data-i18n="p4.meta1L">Fonte</dt>
+            <dd class="case-meta-value" data-i18n="p4.meta1V">Portal da Transparência (Gov.br)</dd>
           </div>
           <div class="case-meta-item">
-            <dt class="case-meta-label">Período</dt>
-            <dd class="case-meta-value">2024 (Consolidado) • CSV</dd>
+            <dt class="case-meta-label" data-i18n="p4.meta2L">Período</dt>
+            <dd class="case-meta-value" data-i18n="p4.meta2V">2024 (Consolidado) • CSV</dd>
           </div>
           <div class="case-meta-item">
-            <dt class="case-meta-label">Stack</dt>
-            <dd class="case-meta-value">Python, Pandas &amp; Matplotlib</dd>
+            <dt class="case-meta-label" data-i18n="p4.meta3L">Stack</dt>
+            <dd class="case-meta-value" data-i18n="p4.meta3V">Python, Pandas &amp; Matplotlib</dd>
           </div>
           <div class="case-meta-item">
-            <dt class="case-meta-label">Ambiente</dt>
-            <dd class="case-meta-value">Jupyter Notebook (EDA)</dd>
+            <dt class="case-meta-label" data-i18n="p4.meta4L">Ambiente</dt>
+            <dd class="case-meta-value" data-i18n="p4.meta4V">Jupyter Notebook (EDA)</dd>
           </div>
         </dl>
 
         <figure class="case-cover">
           <div class="case-cover-frame">
-            <img src="asset/img/project-04.jpg" alt="Visualização da análise de gastos públicos com viagens e diárias do Governo Federal" />
+            <img src="asset/img/project-04.jpg" alt="Visualização da análise de gastos públicos com viagens e diárias do Governo Federal" data-i18n-alt="p4.coverAlt" />
           </div>
         </figure>
       </div>
@@ -140,13 +147,13 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">01 / Descrição do Projeto</span>
-            <h2 class="section-title" id="descricao-titulo">Análise Exploratória de Dados (EDA)</h2>
+            <span class="section-kicker" data-i18n="p4.s1Kicker">01 / Descrição do Projeto</span>
+            <h2 class="section-title" id="descricao-titulo" data-i18n="p4.s1Title">Análise Exploratória de Dados (EDA)</h2>
           </div>
-          <p class="section-meta">Insights sobre despesas públicas</p>
+          <p class="section-meta" data-i18n="p4.s1Meta">Insights sobre despesas públicas</p>
         </div>
 
-        <p class="case-intro-text">
+        <p class="case-intro-text" data-i18n="p4.s1Intro">
           Este projeto consolida uma análise exploratória sobre bases abertas de viagens a
           serviço do Governo Federal. O objetivo central é transformar registros brutos de
           diárias e passagens em visões analíticas claras sobre distribuição orçamentária,
@@ -155,27 +162,27 @@
 
         <div class="flexgrid-3">
           <article class="pillar-card">
-            <span class="pillar-index">ÓRGÃOS /</span>
-            <h3 class="pillar-title">Concentração de gastos por órgão</h3>
-            <p class="pillar-desc">
+            <span class="pillar-index" data-i18n="p4.c1Idx">ÓRGÃOS /</span>
+            <h3 class="pillar-title" data-i18n="p4.c1Title">Concentração de gastos por órgão</h3>
+            <p class="pillar-desc" data-i18n="p4.c1Desc">
               Identificação dos órgãos superiores e solicitantes com maior volume de recursos
               empenhados em diárias e passagens, revelando onde se concentram as despesas.
             </p>
           </article>
 
           <article class="pillar-card">
-            <span class="pillar-index">DESTINOS &amp; MOTIVOS /</span>
-            <h3 class="pillar-title">Padrões de viagens e rotas</h3>
-            <p class="pillar-desc">
+            <span class="pillar-index" data-i18n="p4.c2Idx">DESTINOS &amp; MOTIVOS /</span>
+            <h3 class="pillar-title" data-i18n="p4.c2Title">Padrões de viagens e rotas</h3>
+            <p class="pillar-desc" data-i18n="p4.c2Desc">
               Levantamento dos destinos mais frequentes e classificação das finalidades de
               deslocamento, como missões oficiais, fiscalizações e ações de capacitação.
             </p>
           </article>
 
           <article class="pillar-card">
-            <span class="pillar-index">TEMPORALIDADE /</span>
-            <h3 class="pillar-title">Variações ao longo de 2024</h3>
-            <p class="pillar-desc">
+            <span class="pillar-index" data-i18n="p4.c3Idx">TEMPORALIDADE /</span>
+            <h3 class="pillar-title" data-i18n="p4.c3Title">Variações ao longo de 2024</h3>
+            <p class="pillar-desc" data-i18n="p4.c3Desc">
               Observação da evolução mensal e sazonalidade dos gastos durante o período
               consolidado, apoiando a leitura de picos de demanda e comportamento histórico.
             </p>
@@ -188,13 +195,13 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">02 / Fontes de Dados</span>
-            <h2 class="section-title" id="fontes-titulo">Origem, período e campos relevantes</h2>
+            <span class="section-kicker" data-i18n="p4.s2Kicker">02 / Fontes de Dados</span>
+            <h2 class="section-title" id="fontes-titulo" data-i18n="p4.s2Title">Origem, período e campos relevantes</h2>
           </div>
-          <p class="section-meta">Dados abertos do Governo Federal</p>
+          <p class="section-meta" data-i18n="p4.s2Meta">Dados abertos do Governo Federal</p>
         </div>
 
-        <p class="case-intro-text">
+        <p class="case-intro-text" data-i18n="p4.s2Intro">
           Os dados brutos foram extraídos diretamente do Portal da Transparência em formato
           CSV, contemplando o ano consolidado de 2024 e estruturados a partir das colunas
           estratégicas para cruzamento financeiro e organizacional.
@@ -202,23 +209,23 @@
 
         <div class="flexgrid-2">
           <article class="pillar-card">
-            <span class="pillar-index">ORIGEM &amp; RECORTE /</span>
-            <h3 class="pillar-title">Base oficial em CSV</h3>
+            <span class="pillar-index" data-i18n="p4.c4Idx">ORIGEM &amp; RECORTE /</span>
+            <h3 class="pillar-title" data-i18n="p4.c4Title">Base oficial em CSV</h3>
             <ul class="skill-list">
-              <li>Dados brutos extraídos do Portal da Transparência (formato CSV)</li>
-              <li>Período analisado: ano anterior consolidado (2024)</li>
-              <li>Padronização de codificação, tipos numéricos e datas para análise</li>
+              <li data-i18n="p4.c4Li1">Dados brutos extraídos do Portal da Transparência (formato CSV)</li>
+              <li data-i18n="p4.c4Li2">Período analisado: ano anterior consolidado (2024)</li>
+              <li data-i18n="p4.c4Li3">Padronização de codificação, tipos numéricos e datas para análise</li>
             </ul>
           </article>
 
           <article class="pillar-card">
-            <span class="pillar-index">ATRIBUTOS-CHAVE /</span>
-            <h3 class="pillar-title">Campos relevantes mapeados</h3>
+            <span class="pillar-index" data-i18n="p4.c5Idx">ATRIBUTOS-CHAVE /</span>
+            <h3 class="pillar-title" data-i18n="p4.c5Title">Campos relevantes mapeados</h3>
             <ul class="skill-list">
-              <li>Nome do órgão superior (ex.: Ministério da Economia)</li>
-              <li>Nome do órgão solicitante</li>
-              <li>Valor diárias, Valor passagens e Valor total</li>
-              <li>Motivo da viagem (ex.: Missão oficial, Capacitação)</li>
+              <li data-i18n="p4.c5Li1">Nome do órgão superior (ex.: Ministério da Economia)</li>
+              <li data-i18n="p4.c5Li2">Nome do órgão solicitante</li>
+              <li data-i18n="p4.c5Li3">Valor diárias, Valor passagens e Valor total</li>
+              <li data-i18n="p4.c5Li4">Motivo da viagem (ex.: Missão oficial, Capacitação)</li>
             </ul>
           </article>
         </div>
@@ -229,40 +236,40 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <span class="section-kicker">03 / Métodos e Ferramentas</span>
-            <h2 class="section-title" id="metodos-titulo">Pipeline técnico em Python e Jupyter</h2>
+            <span class="section-kicker" data-i18n="p4.s3Kicker">03 / Métodos e Ferramentas</span>
+            <h2 class="section-title" id="metodos-titulo" data-i18n="p4.s3Title">Pipeline técnico em Python e Jupyter</h2>
           </div>
-          <p class="section-meta">Manipulação, limpeza e visualização</p>
+          <p class="section-meta" data-i18n="p4.s3Meta">Manipulação, limpeza e visualização</p>
         </div>
 
         <div class="flexgrid-3">
           <article class="pillar-card">
-            <span class="pillar-index">AMBIENTE &amp; LINGUAGEM /</span>
-            <h3 class="pillar-title">Python &amp; Jupyter Notebook</h3>
+            <span class="pillar-index" data-i18n="p4.c6Idx">AMBIENTE &amp; LINGUAGEM /</span>
+            <h3 class="pillar-title" data-i18n="p4.c6Title">Python &amp; Jupyter Notebook</h3>
             <ul class="skill-list">
-              <li>Desenvolvimento iterativo e documentado em Jupyter Notebook</li>
-              <li>Scripts reproduzíveis em Python para leitura e inspeção do dataset</li>
-              <li>Versionamento completo do notebook analítico no GitHub</li>
+              <li data-i18n="p4.c6Li1">Desenvolvimento iterativo e documentado em Jupyter Notebook</li>
+              <li data-i18n="p4.c6Li2">Scripts reproduzíveis em Python para leitura e inspeção do dataset</li>
+              <li data-i18n="p4.c6Li3">Versionamento completo do notebook analítico no GitHub</li>
             </ul>
           </article>
 
           <article class="pillar-card">
-            <span class="pillar-index">BIBLIOTECAS /</span>
-            <h3 class="pillar-title">Pandas, Matplotlib e Seaborn</h3>
+            <span class="pillar-index" data-i18n="p4.c7Idx">BIBLIOTECAS /</span>
+            <h3 class="pillar-title" data-i18n="p4.c7Title">Pandas, Matplotlib e Seaborn</h3>
             <ul class="skill-list">
-              <li>pandas para manipulação, transformação e tabulação dos dados</li>
-              <li>matplotlib e seaborn para construção de gráficos comparativos</li>
-              <li>Visualizações orientadas à leitura clara de distribuições e rankings</li>
+              <li data-i18n="p4.c7Li1">pandas para manipulação, transformação e tabulação dos dados</li>
+              <li data-i18n="p4.c7Li2">matplotlib e seaborn para construção de gráficos comparativos</li>
+              <li data-i18n="p4.c7Li3">Visualizações orientadas à leitura clara de distribuições e rankings</li>
             </ul>
           </article>
 
           <article class="pillar-card">
-            <span class="pillar-index">PROCESSAMENTO /</span>
-            <h3 class="pillar-title">Limpeza, filtros e agregações</h3>
+            <span class="pillar-index" data-i18n="p4.c8Idx">PROCESSAMENTO /</span>
+            <h3 class="pillar-title" data-i18n="p4.c8Title">Limpeza, filtros e agregações</h3>
             <ul class="skill-list">
-              <li>Limpeza de dados com tratamento de valores ausentes (missings) e duplicatas</li>
-              <li>Aplicação de filtros analíticos por período e por órgão</li>
-              <li>Agregações estatísticas utilizando somas, médias e contagens</li>
+              <li data-i18n="p4.c8Li1">Limpeza de dados com tratamento de valores ausentes (missings) e duplicatas</li>
+              <li data-i18n="p4.c8Li2">Aplicação de filtros analíticos por período e por órgão</li>
+              <li data-i18n="p4.c8Li3">Agregações estatísticas utilizando somas, médias e contagens</li>
             </ul>
           </article>
         </div>
@@ -273,35 +280,35 @@
       <div class="container">
         <div class="contact-banner">
           <div class="contact-banner-copy">
-            <span class="section-kicker">Repositório &amp; Código</span>
-            <h2 class="section-title" id="proximo-passo-titulo">Acesse o Jupyter Notebook completo</h2>
-            <p class="pillar-desc">
+            <span class="section-kicker" data-i18n="p4.nextKicker">Repositório &amp; Código</span>
+            <h2 class="section-title" id="proximo-passo-titulo" data-i18n="p4.nextTitle">Acesse o Jupyter Notebook completo</h2>
+            <p class="pillar-desc" data-i18n="p4.nextDesc">
               Confira todas as etapas de limpeza, transformação, agregações e gráficos
               gerados diretamente no notebook publicado no GitHub ou explore os demais
               estudos de caso do portfólio.
             </p>
           </div>
           <div class="flex-wrap">
-            <a class="btn btn-primary" href="https://github.com/fhaelmarinho/analise_de_dados-portal_da_transparencia/blob/main/Governo%20Federal%20-%20Analise%20Dados%20de%20Viagem.ipynb" target="_blank" rel="noopener noreferrer">Abrir Notebook no GitHub</a>
+            <a class="btn btn-primary" href="https://github.com/fhaelmarinho/analise_de_dados-portal_da_transparencia/blob/main/Governo%20Federal%20-%20Analise%20Dados%20de%20Viagem.ipynb" target="_blank" rel="noopener noreferrer" data-i18n="p4.nextOpenNotebook">Abrir Notebook no GitHub</a>
 
           </div>
         </div>
       </div>
     </section>
-    <section class="section section--bordered" aria-labelledby="proximo-passo-titulo">
+    <section class="section section--bordered" aria-labelledby="proximo-passo-titulo-contato">
       <div class="container">
         <div class="contact-banner">
           <div class="contact-banner-copy">
-            <span class="section-kicker">Próximos passos</span>
-            <h2 class="section-title" id="proximo-passo-titulo">Quer saber mais sobre este projeto?</h2>
-            <p class="pillar-desc">
+            <span class="section-kicker" data-i18n="common.nextKicker">Próximos passos</span>
+            <h2 class="section-title" id="proximo-passo-titulo-contato" data-i18n="common.nextTitle">Quer saber mais sobre este projeto?</h2>
+            <p class="pillar-desc" data-i18n="p4.nextContactDesc">
               Explore outros trabalhos no portfólio ou entre em contato para conversarmos sobre
               estratégia de produto, UX, arquitetura de informação e desenvolvimento.
             </p>
           </div>
           <div class="flex-wrap">
-            <a class="btn btn-primary" href="index.html#projetos">Ver todos os projetos</a>
-            <a class="btn btn-secondary" href="mailto:fhaelmarinho@gmail.com">Enviar email</a>
+            <a class="btn btn-primary" href="index.html#projetos" data-i18n="common.nextAllProjects">Ver todos os projetos</a>
+            <a class="btn btn-secondary" href="mailto:fhaelmarinho@gmail.com" data-i18n="common.nextSendEmail">Enviar email</a>
           </div>
         </div>
       </div>
@@ -310,15 +317,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy">&copy; 2026 Rafael Marinho. Desenvolvedor, Arquiteto de Informação e UX.</p>
+      <p class="footer-copy" data-i18n="common.footerCopy">&copy; 2026 Rafael Marinho. Desenvolvedor, Arquiteto de Informação e UX.</p>
       <div class="footer-links">
-        <a class="footer-text-link" href="index.html">Home</a>
-        <a class="footer-text-link" href="about.html">About</a>
-        <a class="footer-text-link" href="asset/cv-rafael-marinho.pdf" download="CV-Rafael-Marinho.pdf">Resume (PDF)</a>
+        <a class="footer-text-link" href="index.html" data-i18n="common.navHome">Home</a>
+        <a class="footer-text-link" href="about.html" data-i18n="common.navAbout">About</a>
+        <a class="footer-text-link" href="asset/cv-rafael-marinho.pdf" download="CV-Rafael-Marinho.pdf" data-i18n-href="common.resumeHref" data-i18n-download="common.resumeDownload" data-i18n="common.footerResume">Resume (PDF)</a>
         <a class="footer-text-link" href="mailto:fhaelmarinho@gmail.com">Email</a>
         <a class="footer-text-link" href="https://www.linkedin.com/in/fhaelmarinho" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a class="footer-text-link" href="https://www.github.com/fhaelmarinho" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="footer-text-link" href="https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907" title="Currículo Lattes">Currículo Lattes</a>
+        <a class="footer-text-link" href="https://busca-cv-lattes.cnpq.br/curriculo/3123908207427907" title="Currículo Lattes" data-i18n="common.footerLattes" data-i18n-title="common.lattesTitle">Currículo Lattes</a>
       </div>
     </div>
   </footer>

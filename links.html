@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Links oficiais de Rafael Marinho — Portfólio, Livros na Amazon, GitHub, LinkedIn, Currículo Lattes e Email." />
-  <title>Links — Rafael Marinho</title>
+  <meta name="description" content="Links oficiais de Rafael Marinho — Portfólio, Livros na Amazon, GitHub, LinkedIn, Currículo Lattes e Email." data-i18n-content="links.metaDesc" />
+  <title data-i18n="links.title">Links — Rafael Marinho</title>
   <link rel="icon" type="image/svg+xml" href="asset/img/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -15,6 +15,7 @@
   <meta property="og:title" content="Links — Rafael Marinho" />
   <meta property="og:description" content="Portfólio, Livros na Amazon, GitHub, LinkedIn, Currículo Lattes e contato direto com Rafael Marinho." />
   <meta property="og:image" content="https://fhaelmarinho.vercel.app/asset/img/avatar-rafael.jpeg" />
+  <script src="asset/js/i18n.js" defer></script>
 </head>
 <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KCTS4HB9"></script>
 <script>
@@ -24,7 +25,15 @@
 </script>
 <body class="links-page">
   <main class="links-main">
-    <section class="links-profile" aria-label="Perfil de Rafael Marinho">
+    <div class="links-topbar">
+      <div class="lang-switch" role="group" aria-label="Seletor de idioma" data-i18n-aria-label="common.langAria">
+        <a class="lang-link is-active" href="?lang=pt" data-lang="pt" aria-current="true">PT</a>
+        <span class="lang-sep" aria-hidden="true">|</span>
+        <a class="lang-link" href="?lang=us" data-lang="us">US</a>
+      </div>
+    </div>
+
+    <section class="links-profile" aria-label="Perfil de Rafael Marinho" data-i18n-aria-label="links.profileAria">
       <!-- <div class="links-avatar-wrap">
         <img class="links-avatar" src="asset/img/avatar-rafael.jpeg" alt="Rafael Marinho" />
       </div> -->
@@ -35,14 +44,14 @@
       </span>
 
       <h1 class="links-name">Rafael Marinho</h1>
-      <p class="links-role">Desenvolvedor • Arquiteto de Informação • UX</p>
-      <p class="links-bio">
+      <p class="links-role" data-i18n="links.role">Desenvolvedor • Arquiteto de Informação • UX</p>
+      <p class="links-bio" data-i18n="links.bio">
         Conectando arquitetura de informação, experiência do usuário, análise de dados
         e engenharia full-stack.
       </p>
     </section>
 
-    <nav class="links-stack" aria-label="Links principais">
+    <nav class="links-stack" aria-label="Links principais" data-i18n-aria-label="links.navAria">
       <a class="link-card link-card--featured" href="index.html">
         <span class="link-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -54,9 +63,9 @@
         </span>
         <span class="link-content">
           <span class="link-title-row">
-            <span class="link-title">Portfólio &amp; Estudos de Caso</span>
+            <span class="link-title" data-i18n="links.portfolioTitle">Portfólio &amp; Estudos de Caso</span>
           </span>
-          <span class="link-subtitle">Projetos, UX, sistemas e trajetória profissional</span>
+          <span class="link-subtitle" data-i18n="links.portfolioSub">Projetos, UX, sistemas e trajetória profissional</span>
         </span>
         <span class="link-arrow" aria-hidden="true">&rarr;</span>
       </a>      
@@ -72,7 +81,7 @@
           <span class="link-title-row">
             <span class="link-title">GitHub</span>
           </span>
-          <span class="link-subtitle">Repositórios, Python, web e análise de dados</span>
+          <span class="link-subtitle" data-i18n="links.githubSub">Repositórios, Python, web e análise de dados</span>
         </span>
         <span class="link-arrow" aria-hidden="true">&#8599;</span>
       </a>
@@ -89,7 +98,7 @@
           <span class="link-title-row">
             <span class="link-title">LinkedIn</span>
           </span>
-          <span class="link-subtitle">Experiência profissional, rede e artigos</span>
+          <span class="link-subtitle" data-i18n="links.linkedinSub">Experiência profissional, rede e artigos</span>
         </span>
         <span class="link-arrow" aria-hidden="true">&#8599;</span>
       </a>
@@ -103,9 +112,9 @@
         </span>
         <span class="link-content">
           <span class="link-title-row">
-            <span class="link-title">Currículo Lattes</span>
+            <span class="link-title" data-i18n="links.lattesTitle">Currículo Lattes</span>
           </span>
-          <span class="link-subtitle">Trajetória acadêmica e produção científica (CNPq)</span>
+          <span class="link-subtitle" data-i18n="links.lattesSub">Trajetória acadêmica e produção científica (CNPq)</span>
         </span>
         <span class="link-arrow" aria-hidden="true">&#8599;</span>
       </a>
@@ -117,10 +126,10 @@
         </span>
         <span class="link-content">
           <span class="link-title-row">
-            <span class="link-title">Meus Livros na Amazon</span>
+            <span class="link-title" data-i18n="links.amazonTitle">Meus Livros na Amazon</span>
             <!-- <span class="link-badge">Inserir link</span> -->
           </span>
-          <span class="link-subtitle">Publicações e títulos disponíveis na loja Amazon</span>
+          <span class="link-subtitle" data-i18n="links.amazonSub">Publicações e títulos disponíveis na loja Amazon</span>
         </span>
         <span class="link-arrow" aria-hidden="true">&#8599;</span>
       </a>
@@ -133,7 +142,7 @@
         </span>
         <span class="link-content">
           <span class="link-title-row">
-            <span class="link-title">Enviar Email</span>
+            <span class="link-title" data-i18n="links.emailTitle">Enviar Email</span>
           </span>
           <span class="link-subtitle">fhaelmarinho@gmail.com</span>
         </span>
@@ -144,8 +153,8 @@
 
   <footer class="links-footer">
     <div class="links-footer-nav">
-      <a class="footer-text-link" href="about.html">Sobre mim</a>
-      <a class="footer-text-link" href="asset/cv-rafael-marinho.pdf" download="CV-Rafael-Marinho.pdf">Resume (PDF)</a>
+      <a class="footer-text-link" href="about.html" data-i18n="links.footerAbout">Sobre mim</a>
+      <a class="footer-text-link" href="asset/cv-rafael-marinho.pdf" download="CV-Rafael-Marinho.pdf" data-i18n-href="common.resumeHref" data-i18n-download="common.resumeDownload" data-i18n="common.footerResume">Resume (PDF)</a>
     </div>
     <p class="links-footer-copy">&copy; 2026 Rafael Marinho</p>
   </footer>
